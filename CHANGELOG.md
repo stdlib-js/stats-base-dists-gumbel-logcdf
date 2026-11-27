@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`0e47c97`](https://github.com/stdlib-js/stdlib/commit/0e47c973d9e3e2e4e35fea32638d177cfa8cd4c1) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/logcdf` [(#16844)](https://github.com/stdlib-js/stdlib/pull/16844) _(by Uday Gund)_
 -   [`45b89dc`](https://github.com/stdlib-js/stdlib/commit/45b89dc4b9809816d96cf3176013776cc3575641) - **test:** migrate `stats/base/dists/gumbel/logcdf` to ULP-based assertions [(#15935)](https://github.com/stdlib-js/stdlib/pull/15935) _(by Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -32,11 +33,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
+-   Uday Gund
 
 </section>
 
